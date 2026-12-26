@@ -1,2 +1,37 @@
-# AI-Materials-Education
-智材学伴 | AI-assisted inquiry learning for materials science, public project archive.
+# 智材学伴 · AI Materials Education
+
+> 面向中学生的 AI 材料科学探究式学习平台 · Public project archive
+
+**项目实践者：张译轩 / Zhang Yixuan**  
+[个人官网](https://zhangyixuan.xyz) · [成果档案](https://github.com/zhangyixuan1122/innovation-portfolio)
+
+## 研究问题
+
+材料科学知识抽象，实践实验条件与个性化指导往往有限。项目探索通过 AI 支持学生主动提出问题、理解材料结构与性能之间的联系，再通过安全的虚拟实验和反思形成自己的解释。
+
+## 公开项目设计
+
+根据学校公开报道，平台围绕下面的学习流程探索：
+
+1. 诊断：理解学生当前知识与疑问。
+2. 补学：关联知识资源，并提供适合学习阶段的补充材料。
+3. 答疑：以 AI 辅助解答和启发式提问支持理解。
+4. 实验：用虚拟材料科学实验呈现结构与性能的关系。
+5. 反馈：记录学习过程，帮助学生复盘。
+
+涉及的公开技术方向包括大语言模型、知识检索、知识图谱及虚拟实验。不额外承诺尚未公开的算法、模型性能或教学效果。
+
+## 赛事与训练
+
+2026 年参加全球 AI+材料创新应用大赛，在清华大学完成决赛项目展示与现场答辩，并获得赛事认可。参加赛事科创训练营，完成相关学习实践并取得结业证书。奖项级别以已核实的公开结果为准，不将参赛或培训表述为清华大学就读或录取。
+
+## 项目资料
+
+- [公开项目说明（ZYX Lab）](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/zhicai-xueban-project-note.md)
+- [入围决赛公开记录](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/ai-materials-finalist-record.md)
+- [决赛与科创训练营公开报道](https://www.sohu.com/a/1084548048_121117468)
+
+## 当前仓库状态
+
+这是项目的公开研究与展示档案，不是完整源代码或线上产品发布。未公开实现、实验数据、个人信息和证书图像不纳入本仓库。后续如有经确认适合公开的独立教育演示，将注明版本、来源、验证范围与局限。
+
