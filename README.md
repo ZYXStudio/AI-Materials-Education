@@ -3,7 +3,7 @@
 > 面向中学生的 AI 材料科学探究式学习平台 · Public project archive
 
 **项目实践者：张译轩 / Zhang Yixuan**  
-[个人官网](https://zhangyixuan.xyz) · [成果档案](https://github.com/zhangyixuan1122/innovation-portfolio)
+[个人官网](https://zhangyixuan.xyz) · [成果档案](https://github.com/ZYXStudio/innovation-portfolio)
 
 ## 研究问题
 
@@ -27,8 +27,8 @@
 
 ## 项目资料
 
-- [公开项目说明（ZYX Lab）](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/zhicai-xueban-project-note.md)
-- [入围决赛公开记录](https://github.com/zhangyixuan1122/zyxlab/blob/main/articles/ai-materials-finalist-record.md)
+- [公开项目说明（ZYX Lab）](https://github.com/ZYXStudio/zyxlab/blob/main/articles/zhicai-xueban-project-note.md)
+- [入围决赛公开记录](https://github.com/ZYXStudio/zyxlab/blob/main/articles/ai-materials-finalist-record.md)
 - [决赛与科创训练营公开报道](https://www.sohu.com/a/1084548048_121117468)
 
 ## 当前仓库状态
