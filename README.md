@@ -27,7 +27,7 @@
 
 ## 项目资料
 
-- [公开项目说明（ZYX Lab）](https://github.com/ZYXStudio/zyxlab/blob/main/articles/zhicai-xueban-project-note.md)
+- [公开项目说明（ZYX Studio）](https://github.com/ZYXStudio/zyxlab/blob/main/articles/zhicai-xueban-project-note.md)
 - [入围决赛公开记录](https://github.com/ZYXStudio/zyxlab/blob/main/articles/ai-materials-finalist-record.md)
 - [决赛与科创训练营公开报道](https://www.sohu.com/a/1084548048_121117468)
 - [高中生如何把 AI 用在科学教育？从智材学伴到清华决赛答辩（张译轩，知乎）](https://zhuanlan.zhihu.com/p/2120137321169396034)
